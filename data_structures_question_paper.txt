@@ -1,0 +1,66 @@
+DR. BABASAHEB AMBEDKAR TECHNOLOGICAL UNIVERSITY, LONERE
+BACHELOR OF ENGINEERING (COMPUTER SCIENCE AND ENGINEERING)
+SEMESTER - IV
+SUBJECT: DATA STRUCTURES
+TIME: 3 HOURS
+MAXIMUM MARKS: 100
+
+INSTRUCTIONS:
+1. Attempt all questions.
+2. Figures to the right indicate full marks.
+3. Assume suitable data if necessary.
+
+SECTION - A (20 MARKS)
+(Attempt any FOUR questions. Each question carries 5 marks)
+
+1. Explain the concept of Abstract Data Type (ADT) with an example. What are the advantages of using ADTs in programming?
+
+2. Compare and contrast arrays and linked lists. Discuss the time complexities for insertion and deletion operations in both data structures.
+
+3. What is a stack? Explain the operations performed on a stack with suitable examples. Implement a stack using arrays.
+
+4. Define a queue. Differentiate between linear queue and circular queue. Write an algorithm for insertion and deletion in a circular queue.
+
+5. Explain the concept of recursion. What are the advantages and disadvantages of using recursion? Give an example of a recursive function.
+
+6. What is a binary tree? Explain the different types of binary trees. Write a function to count the number of nodes in a binary tree.
+
+SECTION - B (40 MARKS)
+(Attempt any FOUR questions. Each question carries 10 marks)
+
+7. (a) Explain the working of bubble sort and selection sort algorithms. Compare their time complexities.
+    (b) Write a C program to implement bubble sort on an array of integers.
+
+8. (a) What is a binary search tree (BST)? Explain the operations of insertion and deletion in a BST.
+    (b) Write a function to search for an element in a BST.
+
+9. (a) Define a graph. Explain the different representations of graphs (adjacency matrix and adjacency list).
+    (b) Write an algorithm for breadth-first search (BFS) traversal of a graph.
+
+10. (a) Explain the concept of hashing. What are the different collision resolution techniques?
+    (b) Implement linear probing for collision resolution in hashing.
+
+11. (a) What is a heap? Explain the operations of insertion and deletion in a max-heap.
+    (b) Write a C function to implement heap sort.
+
+12. (a) Explain the different types of linked lists (singly, doubly, circular).
+    (b) Write a C program to implement a doubly linked list with operations for insertion and deletion.
+
+SECTION - C (40 MARKS)
+(Attempt any TWO questions. Each question carries 20 marks)
+
+13. (a) Explain the AVL tree and its balancing operations. What is the purpose of balancing in AVL trees?
+    (b) Write a C program to implement AVL tree insertion.
+    (c) Compare AVL trees with binary search trees.
+
+14. (a) What is a B-tree? Explain the properties and operations of B-trees.
+    (b) Discuss the applications of B-trees in database systems.
+    (c) Write an algorithm for insertion in a B-tree.
+
+15. (a) Explain the different sorting algorithms: quick sort, merge sort, and heap sort.
+    (b) Compare their time complexities and space complexities.
+    (c) Implement quick sort using C programming.
+
+16. (a) Define a graph. Explain the depth-first search (DFS) and breadth-first search (BFS) algorithms.
+    (b) Write C programs to implement DFS and BFS traversals.
+    (c) Discuss the applications of graph traversal algorithms.
